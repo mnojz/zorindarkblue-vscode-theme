@@ -14,6 +14,6 @@ this theme looks better with
 ---
 
 1. preview
-   ![syntax hilighting](https://raw.githubusercontent.com/hello-manoj/extra/main/images/preview.png)
+   ![syntax hilighting](https://raw.githubusercontent.com/mnojz/extra/refs/heads/main/images/vscode-zorin.png)
 
 ---
