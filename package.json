@@ -1,0 +1,29 @@
+{
+  "name": "zorindarkblue",
+  "displayName": "ZorinDarkBlue",
+  "description": "Zorin OS default dark blue style theme for vscode",
+  "publisher": "manojjoshi",
+  "icon": "logo.png",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.73.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "zorin",
+    "theme",
+    "material",
+    "customization"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "zorindarkblue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/zorindarkblue.json"
+      }
+    ]
+  }
+}
